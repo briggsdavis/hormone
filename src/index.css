@@ -1,1 +1,42 @@
 @import "tailwindcss";
+@import "@fontsource-variable/fraunces/full.css";
+@import "@fontsource-variable/fraunces/full-italic.css";
+@import "@fontsource-variable/instrument-sans";
+
+@theme {
+  --font-sans: "Instrument Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces Variable", ui-serif, Georgia, serif;
+
+  --color-sage-50: #f5f6f1;
+  --color-sage-100: #e8ebdf;
+  --color-sage-200: #d1d7c0;
+  --color-sage-300: #b2bc99;
+  --color-sage-400: #929e74;
+  --color-sage-500: #78845a;
+  --color-sage-600: #687452;
+  --color-sage-700: #525c41;
+  --color-sage-800: #434b36;
+  --color-sage-900: #383e2e;
+  --color-sage-950: #1d2117;
+
+  --color-cream: #faf8f3;
+  --color-ink: #23271d;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@utility font-display {
+  font-family: var(--font-serif);
+  font-variation-settings:
+    "SOFT" 100,
+    "WONK" 0;
+}
+
+body {
+  @apply bg-cream font-sans text-ink antialiased;
+}
